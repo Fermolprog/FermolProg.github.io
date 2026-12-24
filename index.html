@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fernando Molina</title>
+<meta name="claude:search" content="Portfolio of Fernando Molina Aguayo, backend software developer in Oruro, Bolivia. Java, Spring Boot, PostgreSQL, JavaFX. Projects: IAI fixed-asset management system, EMAO waste-fee control, COPER dental clinic.">
+<meta name="description" content="Fernando Molina Aguayo, backend software developer in Bolivia. Java, Spring Boot and PostgreSQL.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--petrol:#0f4c5c;--bg:#fff;--ink:#0f1b20;--text:#2b3a3f;--soft:#546469;--line:#c9d8dc;--link:#0f4c5c;--tint:#eaf2f4;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a1f;--ink:#f1f7f8;--text:#cfdcdf;--soft:#9db1b6;--line:#2b444c;--link:#9fc8d0;--tint:#142830;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0d1a1f;--ink:#f1f7f8;--text:#cfdcdf;--soft:#9db1b6;--line:#2b444c;--link:#9fc8d0;--tint:#142830;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.65 Poppins,system-ui,sans-serif}
+html[data-lang=en] [lang=es],html[data-lang=es] [lang=en]:not(html){display:none}
+h1,h2,h3{color:var(--ink);font-family:"League Spartan",Poppins,sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,44px)}
+h3{font-size:22px;line-height:1.2}
+p{margin:0;max-width:64ch}
+a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid #58a9b8;outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1160px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
+/* hero */
+.hero{background:var(--petrol);color:#d5e8ec;overflow:hidden}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px}
+.bar nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+.hero a{color:#fff}
+.bar nav a{text-decoration:none;font-size:15px;padding:6px 0}
+.bar nav a:hover{text-decoration:underline}
+.lang{font:500 15px Poppins,sans-serif;color:#fff;background:none;border:1px solid #6fa0ab;border-radius:6px;padding:8px 14px;min-height:40px;cursor:pointer;white-space:nowrap}
+.lang:hover{background:#1a5d6e}
+.intro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,56px);align-items:center;padding-block:clamp(28px,5vw,64px) clamp(44px,6vw,80px)}
+.hero h1{color:#fff;font-size:clamp(40px,5vw,52px);line-height:.98}
+.role{color:#fff;font-weight:600;font-size:20px;margin-top:14px}
+.intro p.lead{margin-top:18px;font-size:17px}
+.links li{list-style:none}.links li+li{margin:0}.links{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:24px;padding:0;list-style:none}
+.links a{display:inline-block;padding:6px 0}
+.shot{width:min(1000px,68vw);max-width:none;border-radius:10px 0 0 10px;box-shadow:0 24px 60px rgba(0,20,28,.45)}
+/* sections */
+section{padding-block:clamp(52px,7vw,92px)}
+section+section{border-top:1px solid var(--line)}
+.sub{color:var(--soft);margin-top:10px}
+.open{margin-top:22px;font-size:18px;color:var(--ink)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:36px clamp(28px,4vw,56px);margin-top:40px}
+.cols p,.cols ul{margin-top:10px}
+ul{padding-left:1.15em;margin:0}
+li+li{margin-top:6px}
+li::marker{color:#4f93a1}
+dl{margin:36px 0 0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:0 28px;border-top:1px solid var(--line)}
+dt,dd{margin:0;padding:11px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--ink);font-weight:600}
+dl{column-gap:0}dt{padding-right:28px}
+figure{margin:0}
+figure img{border:1px solid var(--line);border-radius:10px;background:#fff}
+figcaption{font-size:14px;color:var(--soft);margin-top:10px;max-width:60ch}
+.wide{margin-top:52px}
+.pair{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8.6fr);gap:clamp(20px,3vw,36px);margin-top:36px;align-items:start}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:52px clamp(32px,6vw,80px)}
+.two h2{font-size:clamp(28px,3.2vw,34px)}
+.two ul{margin-top:18px}.two p.txt{margin-top:18px}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:32px clamp(32px,6vw,80px)}
+.about dl{margin-top:0}
+.edu{margin-top:44px}
+footer{background:var(--petrol);color:#d5e8ec;padding-block:clamp(48px,6vw,76px)}
+footer h2{color:#fff}footer a{color:#fff}
+footer p{margin-top:14px}
+.mail{font-size:clamp(18px,3vw,24px);font-weight:500;overflow-wrap:anywhere}
+@media (max-width:820px){
+.intro,.pair,.about{grid-template-columns:minmax(0,1fr)}
+.shot{width:760px}
+.pair figure:first-child{max-width:420px}
+}
+@media (max-width:480px){
+.bar nav{display:none}.bar{justify-content:flex-end}
+dl{grid-template-columns:minmax(0,1fr)}dt{border:0;padding-bottom:0}dd{padding-top:2px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="wrap">
+<div class="bar">
+<nav>
+<a href="#iai"><span lang="en">Main project</span><span lang="es">Proyecto principal</span></a>
+<a href="#more"><span lang="en">Other systems</span><span lang="es">Otros sistemas</span></a>
+<a href="#skills"><span lang="en">Skills</span><span lang="es">Habilidades</span></a>
+<a href="#contact"><span lang="en">Contact</span><span lang="es">Contacto</span></a>
+</nav>
+<button class="lang" type="button"><span lang="en">Español</span><span lang="es">English</span></button>
+</div>
+<div class="intro">
+<div>
+<h1>Fernando Molina Aguayo</h1>
+<p class="role">Backend Software Developer</p>
+<p class="lead" lang="en">I build management systems with Java, Spring Boot and PostgreSQL, from gathering the requirements to the tested software. I live in Oruro, Bolivia (UTC-4).</p>
+<p class="lead" lang="es">Desarrollo sistemas de gestión con Java, Spring Boot y PostgreSQL, desde el relevamiento de requerimientos hasta el software probado. Vivo en Oruro, Bolivia (UTC-4).</p>
+<ul class="links">
+<li><a href="https://github.com/FermolProg">GitHub</a></li>
+<li><a href="https://www.linkedin.com/in/fernando-molina-aguayo-23b430b8/">LinkedIn</a></li>
+<li><a href="mailto:fernando.molina.dev@gmail.com">fernando.molina.dev@gmail.com</a></li>
+</ul>
+</div>
+<img class="shot" src="img/activos.webp" width="1600" height="950" alt="Asset inventory screen of the IAI system: a searchable table with codes, items, physical condition and location">
+</div>
+</div>
+</header>
+
+<main>
+<section id="iai"><div class="wrap">
+<h2><span lang="en">Fixed-asset management for a technical institute</span><span lang="es">Gestión de activos fijos para un instituto técnico</span></h2>
+<p class="sub">Instituto Tecnológico IAI, Oruro</p>
+<p class="open" lang="en">The institute tracked its tools and equipment in Excel sheets and handwritten notes. Codes were not uniform, and of 18 control documents I looked for, only 7 existed. I designed and built the system that replaces that process.</p>
+<p class="open" lang="es">El instituto controlaba sus herramientas y equipos con hojas de Excel y notas a mano. Los códigos no eran uniformes y, de 18 documentos de control que busqué, solo existían 7. Diseñé y construí el sistema que reemplaza ese proceso.</p>
+
+<dl>
+<dt><span lang="en">Role</span><span lang="es">Rol</span></dt><dd><span lang="en">Sole developer: requirements, database, backend, desktop client and tests</span><span lang="es">Desarrollador único: requerimientos, base de datos, backend, cliente de escritorio y pruebas</span></dd>
+<dt><span lang="en">Dates</span><span lang="es">Fechas</span></dt><dd><span lang="en">July to November 2026, five Scrum sprints</span><span lang="es">Julio a noviembre de 2026, cinco sprints con Scrum</span></dd>
+<dt><span lang="en">Built with</span><span lang="es">Tecnologías</span></dt><dd>Java 25, Spring Boot 4.1, Spring Security, JPA/Hibernate, JavaFX, PostgreSQL 18, Docker, Maven</dd>
+<dt><span lang="en">Result</span><span lang="es">Resultado</span></dt><dd><span lang="en">Accepted by the institute’s administration; graded 100/100 as my degree project. Full rollout is planned for January 2027.</span><span lang="es">Aceptado por la administración del instituto y calificado con 100/100 como proyecto de grado. La puesta en marcha completa está prevista para enero de 2027.</span></dd>
+</dl>
+
+<figure class="wide"><img src="img/inventario.webp" width="1600" height="950" loading="lazy" alt="General inventory report with totals and a table of assets, with Excel and PDF export buttons">
+<figcaption><span lang="en">General inventory report, exportable to Excel and PDF. The screens show demonstration data.</span><span lang="es">Reporte de inventario general, exportable a Excel y PDF. Las pantallas muestran datos de demostración.</span></figcaption></figure>
+
+<div class="cols">
+<div><h3><span lang="en">What it does</span><span lang="es">Qué hace</span></h3>
+<ul lang="en"><li>Registers every asset with its code, photo, condition and location, and keeps its history.</li><li>Handles acquisitions and suppliers.</li><li>Records assignments, returns, transfers and disposals, with printable PDF documents.</li><li>Notifies users in real time and logs each action for audit.</li></ul>
+<ul lang="es"><li>Registra cada activo con su código, foto, estado y ubicación, y conserva su historial.</li><li>Gestiona adquisiciones y proveedores.</li><li>Registra asignaciones, devoluciones, traslados y bajas, con actas en PDF.</li><li>Notifica a los usuarios en tiempo real y audita cada acción.</li></ul></div>
+<div><h3><span lang="en">How it is built</span><span lang="es">Cómo está construido</span></h3>
+<ul lang="en"><li>A Spring Boot server with a REST API and WebSocket, and a JavaFX desktop client.</li><li>A PostgreSQL schema of 45 tables and 80 foreign keys.</li><li>JWT with refresh tokens; the server checks permissions on every request.</li><li>Files in Cloudflare R2, PDFs with JasperReports, Excel with Apache POI.</li></ul>
+<ul lang="es"><li>Un servidor Spring Boot con API REST y WebSocket, y un cliente de escritorio JavaFX.</li><li>Un esquema PostgreSQL de 45 tablas y 80 llaves foráneas.</li><li>JWT con refresh tokens; el servidor verifica los permisos en cada solicitud.</li><li>Archivos en Cloudflare R2, PDF con JasperReports y Excel con Apache POI.</li></ul></div>
+<div><h3><span lang="en">How it was checked</span><span lang="es">Cómo se verificó</span></h3>
+<ul lang="en"><li>79 functional and 24 non-functional requirements, written as 26 user stories.</li><li>121 unit tests, 59 black-box cases and 17 end-to-end flows.</li><li>15 non-functional tests based on ISO/IEC 25010: 11 fully met, 4 partially.</li></ul>
+<ul lang="es"><li>79 requerimientos funcionales y 24 no funcionales, con 26 historias de usuario.</li><li>121 pruebas unitarias, 59 casos de caja negra y 17 flujos de extremo a extremo.</li><li>15 pruebas no funcionales según ISO/IEC 25010: 11 cumplidas por completo y 4 parcialmente.</li></ul></div>
+</div>
+
+<div class="pair">
+<figure><img src="img/detalle.webp" width="900" height="1273" loading="lazy" alt="Detail panel of an angle grinder with its photo, brand and condition">
+<figcaption><span lang="en">Asset detail, with its photo.</span><span lang="es">Detalle de un activo, con su fotografía.</span></figcaption></figure>
+<figure><img src="img/permisos.webp" width="1200" height="987" loading="lazy" alt="Dialog for assigning permissions to the coordinator role, 19 of 57 assigned">
+<figcaption><span lang="en">Permissions are assigned by role. The coordinator role has 19 of 57.</span><span lang="es">Los permisos se asignan por rol. El rol de coordinador tiene 19 de 57.</span></figcaption></figure>
+</div>
+<p class="sub" style="margin-top:36px"><span lang="en">Technical documentation is available on request.</span><span lang="es">La documentación técnica está disponible a solicitud.</span></p>
+</div></section>
+
+<section id="more"><div class="wrap two">
+<article>
+<h2><span lang="en">Waste-fee control for a city</span><span lang="es">Control de tasas de aseo</span></h2>
+<p class="sub"><span lang="en">EMAO, Oruro Municipal Sanitation Company. 2026, team of two, in its final stage</span><span lang="es">Empresa Municipal de Aseo Oruro (EMAO). 2026, equipo de dos, en etapa final</span></p>
+<p class="txt" lang="en">In Oruro the waste-collection fee is charged on the electricity bill. This system lets the sanitation company check that ENDE, the electricity company, charges each consumer the right fee.</p>
+<p class="txt" lang="es">En Oruro la tasa de aseo se cobra en la factura de luz. Este sistema permite a la empresa de aseo controlar que ENDE cobre a cada consumidor la tasa que corresponde.</p>
+<ul lang="en"><li>A JavaFX desktop client and a Flutter mobile app share one Spring Boot API.</li><li>Imports the city’s consumer records from Excel.</li><li>Receives category-change requests from the mobile app and produces the official letters to ENDE.</li><li>Keeps the rates of each category with their start and end dates.</li></ul>
+<ul lang="es"><li>Un cliente de escritorio JavaFX y una app móvil Flutter usan la misma API Spring Boot.</li><li>Importa desde Excel los consumidores de la ciudad.</li><li>Recibe solicitudes de cambio de categoría desde la app móvil y genera los cites para ENDE.</li><li>Guarda las tarifas de cada categoría con sus fechas de inicio y fin.</li></ul>
+</article>
+<article>
+<h2><span lang="en">Dental clinic records</span><span lang="es">Gestión de una clínica dental</span></h2>
+<p class="sub"><span lang="en">COPER Dental Clinic. 2026 to present</span><span lang="es">Clínica dental COPER. 2026 a la actualidad</span></p>
+<p class="txt" lang="en">A desktop system built around an interactive dental chart, the odontogram. I am now refactoring it into a SaaS product.</p>
+<p class="txt" lang="es">Un sistema de escritorio construido alrededor de un odontograma interactivo. Ahora lo estoy refactorizando hacia un producto SaaS.</p>
+<ul lang="en"><li>Interactive odontogram.</li><li>Inventory, reports and clinical documents.</li><li>JavaFX with PostgreSQL.</li></ul>
+<ul lang="es"><li>Odontograma interactivo.</li><li>Inventarios, reportes y documentos clínicos.</li><li>JavaFX con PostgreSQL.</li></ul>
+</article>
+</div></section>
+
+<section id="skills"><div class="wrap about">
+<h2><span lang="en">Skills and education</span><span lang="es">Habilidades y formación</span></h2>
+<div>
+<dl>
+<dt><span lang="en">Languages</span><span lang="es">Lenguajes</span></dt><dd>Java, SQL, PHP, JavaScript, Dart</dd>
+<dt>Backend</dt><dd>Spring Boot, Spring Security, Hibernate/JPA, REST, JWT, WebSocket, Laravel</dd>
+<dt><span lang="en">Interfaces</span><span lang="es">Interfaces</span></dt><dd>JavaFX, Flutter</dd>
+<dt><span lang="en">Databases</span><span lang="es">Bases de datos</span></dt><dd>PostgreSQL, MySQL</dd>
+<dt><span lang="en">Tools</span><span lang="es">Herramientas</span></dt><dd>Git, GitHub, Docker, Maven, Postman, IntelliJ IDEA</dd>
+<dt><span lang="en">Analysis</span><span lang="es">Análisis</span></dt><dd><span lang="en">Requirements, user stories, Scrum</span><span lang="es">Requerimientos, historias de usuario, Scrum</span></dd>
+</dl>
+<div class="edu">
+<h3><span lang="en">Associate Degree in Computer Systems</span><span lang="es">Técnico Superior en Sistemas Informáticos</span></h3>
+<p class="sub"><span lang="en">INSCO Higher Technical Institute, 2024 to 2026. Diploma in process.</span><span lang="es">Instituto Técnico Superior de Comercio “INSCO”, 2024 a 2026. Título en trámite.</span></p>
+<p style="margin-top:16px"><span lang="en">First place at the INSCO Technology Fair 2024 (robotics, electronics and Arduino).</span><span lang="es">Primer lugar en la Feria Tecnológica INSCO 2024 (robótica, electrónica y Arduino).</span></p>
+</div>
+</div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+<h2><span lang="en">Contact</span><span lang="es">Contacto</span></h2>
+<p class="mail"><a href="mailto:fernando.molina.dev@gmail.com">fernando.molina.dev@gmail.com</a></p>
+<ul class="links"><li><a href="https://github.com/FermolProg">github.com/FermolProg</a></li><li><a href="https://www.linkedin.com/in/fernando-molina-aguayo-23b430b8/">LinkedIn</a></li></ul>
+</div></footer>
+<script>
+(function(){
+var r=document.documentElement;
+function set(l){r.dataset.lang=l;r.lang=l;try{localStorage.setItem('lang',l)}catch(e){}}
+var q=/[?&]lang=(es|en)/.exec(location.search),s=null;try{s=localStorage.getItem('lang')}catch(e){}
+var l=q?q[1]:s;if(l==='es'||l==='en')set(l);
+document.querySelector('.lang').addEventListener('click',function(){set(r.dataset.lang==='en'?'es':'en')});
+})();
+</script>
+</body>
+</html>
